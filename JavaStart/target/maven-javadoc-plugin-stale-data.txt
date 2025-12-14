@@ -1,0 +1,42 @@
+@options
+@packages
+-encoding
+'UTF-8'
+-protected
+-source
+'22'
+-sourcepath
+'D:/Java Project/JavaStart/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2025. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'D:/Java Project/JavaStart/target/site/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'JavaStart 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'JavaStart 1.0-SNAPSHOT API'
+com.abtech.ai.arraydemo
+com.abtech.ai.javastart
+PatternNewDemoPackages
+D:\Java Project\JavaStart\src\main\java = 1747981315375
+D:\Java Project\JavaStart\target\site\apidocs\allclasses-index.html = 1748414393233
+D:\Java Project\JavaStart\target\site\apidocs\allpackages-index.html = 1748414393235
+D:\Java Project\JavaStart\target\site\apidocs\element-list = 1748414392837
+D:\Java Project\JavaStart\target\site\apidocs\help-doc.html = 1748414393268
+D:\Java Project\JavaStart\target\site\apidocs\index-all.html = 1748414393261
+D:\Java Project\JavaStart\target\site\apidocs\index.html = 1748414393206
+D:\Java Project\JavaStart\target\site\apidocs\member-search-index.js = 1748414393239
+D:\Java Project\JavaStart\target\site\apidocs\module-search-index.js = 1748414393236
+D:\Java Project\JavaStart\target\site\apidocs\overview-summary.html = 1748414393265
+D:\Java Project\JavaStart\target\site\apidocs\overview-tree.html = 1748414393200
+D:\Java Project\JavaStart\target\site\apidocs\package-search-index.js = 1748414393236
+D:\Java Project\JavaStart\target\site\apidocs\search.html = 1748414393262
+D:\Java Project\JavaStart\target\site\apidocs\tag-search-index.js = 1748414393240
+D:\Java Project\JavaStart\target\site\apidocs\type-search-index.js = 1748414393237

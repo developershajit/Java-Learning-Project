@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"com.abtech.ai.arraydemo"},{"l":"com.abtech.ai.javastart"},{"l":"PatternNewDemoPackages"}];updateSearchResults();
